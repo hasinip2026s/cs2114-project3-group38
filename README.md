@@ -186,3 +186,84 @@ The table distinguishes **original contributions** from **Deliverable 4 revision
 **Liangru Ji:** As described in our earlier project documentation, GenAI was used to review code, help organize an initial draft, and suggest the structure for `BrewQueueController` and its tests. The suggested work was reviewed and revised to fit the team's design.
 
 **Hasini Pottipati:** I drafted `Order` and `ConsoleView` on my own, based on our planned method signatures and test cases. I then used Claude to suggest improvements and to compare my work against the rubric, and I kept only the changes I reviewed and understood. The JUnit tests were created using GenAI.
+
+## Deliverable 5 — Final Build & Presentation
+
+### Final Build
+
+The final version of BrewQueue builds upon the previous
+prototype while maintaining a clean Model-View-Controller
+(MVC) architecture.
+
+The application includes the following MVP features:
+
+- Place an order
+- View the next pending order
+- Complete the next order
+- Display all pending orders
+- Exit the application
+
+### D4 Change Feature
+
+- Hot/Iced drink customization
+- Estimated waiting and preparation times
+- Dynamic ETA recalculation after completing or
+  canceling orders
+
+### Completed Stretch Goals
+
+- Order cancellation by order number
+- Estimated waiting times based on the FIFO queue
+
+### Designing for Change
+
+The separation of the model, view, and controller allowed
+us to introduce new features without redesigning the
+entire application.
+
+The OrderManager handles ETA calculations and order
+management, while ConsoleView handles user interaction
+and BrewQueueController coordinates the application flow.
+
+The existing LinkedQueue structure supports the new
+features without requiring structural changes.
+
+### Final Testing
+
+The JUnit test suite covers:
+
+- FIFO queue operations
+- Order creation and validation
+- Hot/Iced drink customization
+- Order cancellation
+- ETA calculations and updates
+- Invalid user input
+- Console output and controller behavior
+
+The model tests directly verify order management and ETA
+calculations independently of the user interface.
+
+To reproduce the test results, follow the JUnit testing
+instructions provided earlier in this README.
+
+### Final Attribution
+
+The file-by-file attribution table provided earlier in
+this README documents the original contributions and
+subsequent revisions made by each team member.
+
+### Final JUnit Test Results
+
+- Total tests: 85
+- Passed: 85
+- Failures: 0
+- Errors: 0
+- Pass rate: 100%
+
+All 85 JUnit tests passed successfully in Eclipse
+for Deliverable 5.
+
+### Individual Reflections
+
+Individual reflections for Deliverable 5 are stored
+in the `writeups/` directory of this repository.
