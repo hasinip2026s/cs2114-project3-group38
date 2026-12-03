@@ -1,25 +1,10 @@
 ## Individual Reflection — Liangru Ji
+Project 3 helped me understand how user input connects to the rest of a program. My main responsibility was developing BrewQueueController, including the menu loop and input retry logic, along with its tests. This helped me see how the controller connects the view and model in MVC.
 
-Project 3 helped me understand how a queue can be used in a real application. BrewQueue allows users to place drink orders, 
-view pending orders, and complete or cancel orders.My main contribution was developing BrewQueueController, 
-including the menu loop, input retry logic, and controller tests.. Through this project, 
-I learned how different parts of a program need to work together.
+One challenge was handling invalid input. If a user entered an incorrect menu option or an invalid value, the program needed to let them try again without crashing. I learned to think about different user actions instead of only following the normal ordering process.
 
+As we added Hot/Iced options and estimated waiting times, the controller needed to connect these features to the menu. Keeping order calculations in the model and display tasks in the view made the controller easier to follow. However, these changes still required clear communication about method names and expected results.
 
-One feature I found interesting was the estimated waiting time. 
-An order’s wait time depends on the preparation times of the orders ahead of it. Its ready time also includes its own preparation time. 
-This helped me understand how we could use the existing FIFO queue to support a new feature.
+Testing the controller with scripted input helped me check sequences of actions, including mistakes followed by valid input. Next time, I would plan these test cases earlier and test with the other components more frequently.
 
-
-The MVC structure also became clearer to me. The view displays information, while the model handles orders and calculations. 
-The controller connects them. Keeping these responsibilities separate helped us add features such as Hot/Iced options and 
-estimated wait times while keeping the queue structure.
-
-
-I also learned why checking unusual situations matters. 
-Empty queues, blank names, and invalid cancellation numbers should not crash the program or damage the queue. 
-Next time, I would test these cases earlier and agree on method names and expected behavior with my teammates before integration.
-
-
-GenAI helped with ideas and possible test cases, but reviewing its suggestions was still necessary. Overall, 
-this project taught me to think more carefully about program design and to check how changes affect the whole application.
+GenAI was useful for discussing code structure and possible test cases. I still needed to review its suggestions and check that they matched our program. Overall, this project helped me become more careful about input handling and understand the importance of clear responsibilities in teamwork.
