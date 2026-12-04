@@ -1,0 +1,9 @@
+Project 3 helped me understand how data structures can be used in real-world applications rather than just in labs and class exercises. My main contribution to BrewQueue was working on the LinkedQueue implementation and its testing. This helped me better understand FIFO ordering and the importance of maintaining the correct references when adding or removing elements.
+
+As our project progressed, we expanded the original design to include features such as Hot/Iced drink options and estimated waiting times. These features made the application more realistic and useful while still maintaining the original queue structure.
+
+Back in Week 10, I understood separation of concerns as simply dividing a program into different classes. Now, I understand that each component should have a specific responsibility and should be able to function independently. For example, the LinkedQueue should manage the orders without needing to know how they are displayed or how the user interacts with the program.
+
+MVC helped us divide responsibilities among group members and made the program easier to maintain. However, it also made integration more challenging because changes in one component could require adjustments in another. This made communication between group members especially important.
+
+Overall, this project helped me improve my understanding of queues, testing, MVC, and working on a shared codebase. If I were to do this project again, I would focus on testing and integrating components earlier to avoid potential issues toward the end of development.
